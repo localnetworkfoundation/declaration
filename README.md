@@ -8,6 +8,7 @@
 A Local Network is a social network built around local communities and territories. Its main goal is to connect people with the organisations, businesses and initiatives in their area, encouraging them to focus on living their real lives.
 
 A perfect example is [Nearby Community](https://www.nearbycommunity.it), which implements the concept through:
+
 - the discovery of nearby places, events and experiences;
 - "Sidequests", small daily challenges;
 - features that help friends go out together.
@@ -15,6 +16,7 @@ A perfect example is [Nearby Community](https://www.nearbycommunity.it), which i
 ## Statement of Prior Conception and Use
 
 This document is intended to serve as evidence that [Riccardo Ortu](https://www.rikozz.me/) and [Matteo Marras](https://www.matteomarras.it/) (the "Authors") independently conceived and developed the "Local Network" concept, as described herein and as implemented in Nearby Community, and that they:
+
 - conceived it no later than 25 December 2026;
 - first disclosed it to the public no later than 25 December 2026, through this repository.
 
@@ -22,8 +24,8 @@ The Authors hereby assert their authorship and priority with respect to the fore
 
 ## Supporting Evidence
 
-| Date | Evidence | Link or reference |
-| --- | --- | --- |
+| Date            | Evidence                          | Link or reference                                                        |
+| --------------- | --------------------------------- | ------------------------------------------------------------------------ |
 | 12 October 2026 | First Local Network built release | [Nearby Community - Local Network](https://www.nearbycommunity.it/about) |
 
 ## Copyright
@@ -34,6 +36,7 @@ No part of this text may be reproduced or distributed without prior written perm
 ## PGP Signatures
 
 Riccardo Ortu:
+
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
@@ -62,6 +65,25 @@ qcAJsdCmzvF+ctVIjw2bldbS7tk6
 
 ```
 
-Matteo Marras: [to be signed]
+Matteo Marras:
+
 ```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+xjMEay+UcxYJKwYBBAHaRw8BAQdASB1k1GDXqbkT1+vZmPx72JHrh++Qq199
+gn+BmcO0H0HNIE1hdHRlbyA8Y29udGFjdEBtYXR0ZW9tYXJyYXMuaXQ+wsAT
+BBMWCgCFBYJrL5RzAwsJBwkQFoi0chRmte5FFAAAAAAAHAAgc2FsdEBub3Rh
+dGlvbnMub3BlbnBncGpzLm9yZ+No8CdJqz1GKn+j2EhCjRzwYtdG58dKC9cm
+MNh4xJ9PBRUKCA4MBBYAAgECGQECmwMCHgEWIQRaWV/FoHCC+BwD5s4WiLRy
+FGa17gAATBMBAIYCPEGMpH56im2jGFQYQhBt/elNeZs+V5a5vmwtFiVEAQCi
+7qVOaWPaZ5YhqtRVGv4eIAeHy3gtNnSbd4Kkf3EmCs44BGsvlHMSCisGAQQB
+l1UBBQEBB0Co0IfqaALhog2y1YYKNkV8xACpBgiFKxgP3SjfwTHdQwMBCAfC
+vgQYFgoAcAWCay+UcwkQFoi0chRmte5FFAAAAAAAHAAgc2FsdEBub3RhdGlv
+bnMub3BlbnBncGpzLm9yZ3dSkI7jFAjlb+v54pixHA48Dj0QIg3Q7Ukdin6P
+2+dmApsMFiEEWllfxaBwgvgcA+bOFoi0chRmte4AAL6uAP9yrH/CDVxe5yr3
+BoNaUxVbhYFItUGw1ZuOBbHr91vlYQD+NltppcnG5kPEbd/X9dp9rVwNpgNg
+4nyH4CuiOIlqlw4=
+=/nxm
+-----END PGP PUBLIC KEY BLOCK-----
+
 ```
